@@ -21,7 +21,7 @@
 <img src= "https://imgur.com/4lxYpTP.png" alt="Upgrade de Velocidade" width="24" height="24">  Quantidade Máxima = 16<br>
 <img src= "https://imgur.com/bVI5tVi.png" alt="Upgrade de Força" width="24" height="24">  Quantidade Máxima = 16<br>
 <img src= "https://imgur.com/w6Xg6Q9.png" alt="Upgrade de Velocidade" width="24" height="24">  Quantidade Máxima = 1<br>
-<img src= "https://imgur.com/w6Xg6Q9.png" alt="Upgrade de Ejeção" width="24" height="24">  Quantidade Máxima = 1 (Faltando)<br>
+<img src= "https://imgur.com/9UWpWdx.png" alt="Upgrade de Ejeção" width="24" height="24">  Quantidade Máxima = 1<br>
 <img src= "https://i.imgur.com/fnScS7O.png" alt="Linking Tool" width="24" height="24">  Ferramenta de Ligação<br>
 </h4>
 <h5><img src= "https://imgur.com/4lxYpTP.png" alt="Upgrade de Velocidade" width="24" height="24">   Cálculo de Velocidade = Tempo da receita -= ((Tempo da Receita / 2) / 16) * Quantidade de Upgrade de Velocidade</h5>
