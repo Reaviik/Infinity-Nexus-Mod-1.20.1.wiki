@@ -4,7 +4,7 @@
    <img src= "https://imgur.com/C0nMI0H.png" alt="Crusher" width="48" height="48"></img>
   </h2>
  </div>
-<h5>Uma máquina simples que esmaga coisas para extrair óleos ou líquidos.</h5>
+<h5>Este Triturador é capaz de moer qualquer coisa como minérios, gemas e rochas, e dependendo da receita ainda pode ter uma saída a mais a cada 2 níveis.</h5>
 
 <h4>Ampliações aceitas<br>
 <img src= "https://imgur.com/4lxYpTP.png" alt="Upgrade de Velocidade" width="24" height="24">Quantidade Máxima = 16 (4x4)<br>
