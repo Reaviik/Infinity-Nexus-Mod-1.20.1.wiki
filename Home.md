@@ -22,7 +22,7 @@
 <img src= "https://imgur.com/bVI5tVi.png" alt="Upgrade de Força" width="24" height="24">  Quantidade Máxima = 16<br>
 <img src= "https://imgur.com/w6Xg6Q9.png" alt="Upgrade de Velocidade" width="24" height="24">  Quantidade Máxima = 1<br>
 </h4>
-<h5>Cálculo de Velocidade = Tempo da receita -= (Tempo da Receita / 2) * Quantidade de Upgrade de Velocidade</h5>
+<h5><img src= "https://imgur.com/4lxYpTP.png" alt="Upgrade de Velocidade" width="24" height="24">   Cálculo de Velocidade = Tempo da receita -= (Tempo da Receita / 2) * Quantidade de Upgrade de Velocidade</h5>
 <h5>Cálculo de Energia = Em Atualização</h5>
 
 <p><span><img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Generator">Gerador</a></span></p>
