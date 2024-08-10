@@ -12,3 +12,7 @@
 <img src= "https://imgur.com/xxwm2r1.png" alt="Molde de Lingote" width="24" height="24">  Molde de Lingote<br>
 </h4>
 <h5>Uma prensa simples que usa um molde para de ouro no slot inferior para prensar recursos.</h5>
+
+<div>
+ <imgsrc="https://imgur.com/yUuzEjR" alt="Molde de Fio" width="240" height="480"></img>
+<div>
