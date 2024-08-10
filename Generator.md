@@ -1,8 +1,8 @@
- <div class="AppHeader-globalBar pb-2 js-global-bar">
-  <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48"></img>
-  <h1>
-   Gerador
-  </h1>
+ <div>
+  <h2>
+   <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48"></img>
+   <h1>Gerador</h1>
+  </h2>
  </div>
 <h4>
  <img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24">  Geração por Tick = 30<br>
