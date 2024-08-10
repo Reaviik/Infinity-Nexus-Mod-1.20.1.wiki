@@ -5,10 +5,10 @@
   </h2>
  </div>
 <h4>
-<h5>Uma prensa simples que usa um molde 
 <img src= "https://i.imgur.com/mhxNfeC.png" alt="Molde de Fio" width="24" height="24">
 <img src= "https://i.imgur.com/TOKCqDq.png" alt="Molde de Parafuso" width="24" height="24">
 <img src= "https://i.imgur.com/s92FPqU.png" alt="Molde de Vareta" width="24" height="24">
 <img src= "https://i.imgur.com/ycLe7FC.png" alt="Molde de Placa" width="24" height="24">
 <img src= "https://imgur.com/xxwm2r1.png" alt="Molde de Lingote" width="24" height="24">
-para de ouro para prensar recursos.</h5>
+</h4>
+<h5>Uma prensa simples que usa um molde para de ouro no slot inferior para prensar recursos.</h5>
