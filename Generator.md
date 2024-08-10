@@ -1,4 +1,4 @@
- <div class="AppHeader-localBar">
+ <div>
   <h2>
    <h1>Gerador</h1>
    <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48"></img>
