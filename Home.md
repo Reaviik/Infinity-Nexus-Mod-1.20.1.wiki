@@ -5,7 +5,7 @@
 <h2 class="heading-element">Máquinas</h2>
 <h3 style="color:#a83234";>Todas as máquinas necessitam de componente para trabalhar<br></br>
 <img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24"><h5>Durabilidade = 1000</h5>
-<img src= "https://imgur.com/iWbuhmb.png" alt="Componente Básico" width="24" height="24"><h5>Durabilidade = 2000</h5><br>
+<img src= "https://imgur.com/iWbuhmb.png" alt="Componente Básico" width="24" height="24"><h5>Durabilidade = 2000</h5>
 <img src= "https://imgur.com/OaN4FCt.png" alt="Componente Reforçado" width="24" height="24">Durabilidade = 4000<h5></h5>
 <img src= "https://imgur.com/Srisy5W.png" alt="Componente Lógico" width="24" height="24"><h5>Durabilidade = 8000</h5>
 <img src= "https://imgur.com/LEFISHL.png" alt="Componente Avançado" width="24" height="24"><h5>Durabilidade = 16000</h5>
