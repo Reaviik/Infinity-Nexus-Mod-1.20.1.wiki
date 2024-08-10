@@ -13,14 +13,14 @@
 <img src= "https://imgur.com/NbHOzFe.png" alt="Componente Refinado" width="24" height="24">  Durabilidade = 32000<br>
 <img src= "https://imgur.com/IumYCaA.png" alt="Componente Integral" width="24" height="24">  Durabilidade = 64000<br>
 <img src= "https://imgur.com/lm7ufqD.png" alt="Componente Infinity" width="24" height="24">  Durabilidade = Infinita<br>
-<img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24">Usos = 10<br>
+<img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24">   Usos = 10<br>
 <h5>Sendo o Componente Ancestral encontrado apenas em templos do deserto em areia suspeita. E pode se tornar infinito apenas usando um componente Infinity <img src= "https://imgur.com/lm7ufqD.png" alt="Componente Infinity" width="24" height="24"> na mão esquerda e o Ancestral <img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24"> na mão direita, isso consumira o componente Infinity e fará com que o componente Ancestral tenha usos ilimitados.</h5>
 </h4>
 <h3 style="color:#a83234";>Quase todas as máquinas podem ser aprimoradas em velocidade, consumo de energia e ruido</h3>
 <h4>
-<img src= "https://imgur.com/4lxYpTP.png" alt="Upgrade de Velocidade" width="24" height="24">Quantidade Máxima = 16<br>
-<img src= "https://imgur.com/bVI5tVi.png" alt="Upgrade de Força" width="24" height="24">Quantidade Máxima = 16<br>
-<img src= "https://imgur.com/w6Xg6Q9.png" alt="Upgrade de Velocidade" width="24" height="24">Quantidade Máxima = 1<br>
+<img src= "https://imgur.com/4lxYpTP.png" alt="Upgrade de Velocidade" width="24" height="24">  Quantidade Máxima = 16<br>
+<img src= "https://imgur.com/bVI5tVi.png" alt="Upgrade de Força" width="24" height="24">  Quantidade Máxima = 16<br>
+<img src= "https://imgur.com/w6Xg6Q9.png" alt="Upgrade de Velocidade" width="24" height="24">  Quantidade Máxima = 1<br>
 </h4>
 <h5>Cálculo de Velocidade = Tempo da receita -= (Tempo da Receita / 2) * Quantidade de Upgrade de Velocidade</h5>
 <h5>Cálculo de Energia = Em Atualização</h5>
