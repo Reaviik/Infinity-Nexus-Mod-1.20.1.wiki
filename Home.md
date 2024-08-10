@@ -4,10 +4,15 @@
 
 <h2 class="heading-element">Máquinas</h2>
 <h3 style="color:#a83234";>Todas as máquinas necessitam de componente para trabalhar<br>
-<img src= "https://i.imgur.com/TOKCqDq.png" alt="Molde de Parafuso" width="48" height="48">
-<img src= "https://i.imgur.com/TOKCqDq.png" alt="Molde de Parafuso" width="48" height="48">
-<img src= "https://i.imgur.com/TOKCqDq.png" alt="Molde de Parafuso" width="48" height="48">
-<img src= "https://i.imgur.com/TOKCqDq.png" alt="Molde de Parafuso" width="48" height="48">
+<img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="48" height="48">
+<img src= "https://imgur.com/iWbuhmb.png" alt="Componente Básico" width="48" height="48">
+<img src= "https://imgur.com/OaN4FCt.png" alt="Componente Reforçado" width="48" height="48">
+<img src= "https://imgur.com/NbHOzFe.png" alt="Componente Lógico" width="48" height="48">
+<img src= "https://imgur.com/LEFISHL.png" alt="Componente Avançado" width="48" height="48">
+<img src= "https://imgur.com/NbHOzFe.png" alt="Componente Refinado" width="48" height="48">
+<img src= "https://imgur.com/IumYCaA.png" alt="Componente Integral" width="48" height="48">
+<img src= "https://imgur.com/lm7ufqD.png" alt="Componente Infinity" width="48" height="48">
+<img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="48" height="48">
 </h3>
  <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48">Gerador</img>
 <h5>Este gerador movido a combustível sólido de qualquer tipo gera FE/t baseado no componente instalado nele, indo de 30FE/t com o componente nível 1 e 270FE/t usando o Componente Ancestral (nível 9), Basicamente cada nível aumenta 30FR/t</h5>
