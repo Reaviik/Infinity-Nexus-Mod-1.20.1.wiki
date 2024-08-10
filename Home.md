@@ -40,7 +40,7 @@
 <p><span><img src= "https://imgur.com/WVMnWal.png" alt="Mob Crusher" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Mob Crusher">Esmagador de Monstros</a></span></p>
 <p><span><img src= "https://imgur.com/qP9zM37.png" alt="Assembler" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Assembler">Montadora</a></span></p>
 <p><span><img src= "https://imgur.com/HZYL5JJ.png" alt="Recycler" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Recycler">Reciclador</a></span></p>
-<p><span><img src= "https://imgur.com/XwlMsmS.png" alt="Condenser" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Condenser">Condensador</a></span></p>
+<p><span><img src= "https://imgur.com/XwlMsmS.png" alt="Matter Condenser" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Matter Condenser">Condensador</a></span></p>
 
  <img src= "https://imgur.com/SenNxfa.png" alt="Miner" width="48" height="48">Mineradora</img>
 
