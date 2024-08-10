@@ -21,6 +21,7 @@
 <img src= "https://imgur.com/4lxYpTP.png" alt="Upgrade de Velocidade" width="24" height="24">  Quantidade Máxima = 16<br>
 <img src= "https://imgur.com/bVI5tVi.png" alt="Upgrade de Força" width="24" height="24">  Quantidade Máxima = 16<br>
 <img src= "https://imgur.com/w6Xg6Q9.png" alt="Upgrade de Velocidade" width="24" height="24">  Quantidade Máxima = 1<br>
+<img src= "https://imgur.com/w6Xg6Q9.png" alt="Upgrade de Ejeção" width="24" height="24">  Quantidade Máxima = 1 (Faltando)<br>
 <img src= "https://i.imgur.com/fnScS7O.png" alt="Linking Tool" width="24" height="24">  Ferramenta de Ligação<br>
 </h4>
 <h5><img src= "https://imgur.com/4lxYpTP.png" alt="Upgrade de Velocidade" width="24" height="24">   Cálculo de Velocidade = Tempo da receita -= ((Tempo da Receita / 2) / 16) * Quantidade de Upgrade de Velocidade</h5>
@@ -28,6 +29,8 @@
 <h5><img src= "https://imgur.com/bVI5tVi.png" alt="Upgrade de Força" width="24" height="24">Cálculo de Energia = Em Atualização</h5>
 <h5><img src= "https://i.imgur.com/fnScS7O.png" alt="Ferramenta de Ligação" width="24" height="24">   Transfere os itens obtidos pela máquina para um inventario externo. Clique em um Baú (exemplo) para obter as coordenada, precisa estar renomeado com as coordenada para funcionar Ex: w=0,x=1,y=1,x=1,face=up</h5>
 <h5>Cálculo de Energia = Em Atualização</h5>
+<h5>Componentes e Ampliações podem ser removidos pela parte de cima das máquinas</h5>
+<h5>Todas as máquinas podem ejetar o(s) item(s) pronto(s) para cima (Em Construção)</h5>
 
 <p><span><img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Generator">Gerador</a></span></p>
 <p><span><img src= "https://imgur.com/8aEwnHP.png" alt="Press" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Press">Prença</a></span></p>
