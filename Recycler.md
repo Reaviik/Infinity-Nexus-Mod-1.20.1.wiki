@@ -18,5 +18,5 @@ A Chance de obtenção de Matéria Residual é de 5% independendo do nível do R
 </h4>
 <div>
  <h3>Exemplo de Craft</h3>
- <img src="https://imgur.com/hO7ksjz.png" alt="Exemplo" width="480" height="240"></img>
+ <img src="https://imgur.com/b1vgrwJ.png" alt="Exemplo" width="480" height="200"></img>
 <div>
