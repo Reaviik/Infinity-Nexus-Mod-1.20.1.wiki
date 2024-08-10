@@ -1,4 +1,4 @@
- <div>
+ <div class="AppHeader-globalBar pb-2 js-global-bar">
   <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48"></img>
   <h1>
    Gerador
