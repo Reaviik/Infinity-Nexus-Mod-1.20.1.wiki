@@ -18,8 +18,11 @@
 <h5>Este gerador movido a combustível sólido de qualquer tipo gera FE/t baseado no componente instalado nele, indo de 30FE/t com o componente nível 1 e 270FE/t usando o Componente Ancestral (nível 9), Basicamente cada nível aumenta 30FR/t. Quanto maior o tempo de queima de um item "Combustível" é oque determina a quantidade total de energia gerada.</h5>
 
 <h4>Ampliações aceitas<br>
-<img src= "https://imgur.com/4lxYpTP.png" alt="Upgrade de Velocidade" width="24" height="24">Quantidade Máxima = 16 (4x4)<br>
+<img src= "https://imgur.com/bVI5tVi.png" alt="Upgrade de Força" width="24" height="24">Quantidade Máxima = 16 (4x4)<br>
 <img src= "https://imgur.com/w6Xg6Q9.png" alt="Upgrade de Ruido" width="24" height="24">Quantidade Máxima = 1 (1x1)<br>
+
+A Transferência de energia é baseada no nível e na quantidade de Ampliações de Força.<br>
+Calculo de transferência: (Nível + Quantidade de Ampliação de Força) * 30<br>
 </h4>
 
 <div>
