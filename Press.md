@@ -14,5 +14,6 @@
 <h5>Uma prensa simples que usa um molde para de ouro no slot inferior para prensar recursos.</h5>
 
 <div>
+ <h3>Exemplo de Craft</h3>
  <img src="https://imgur.com/yUuzEjR.png" alt="Molde de Fio" width="480" height="240"></img>
 <div>
