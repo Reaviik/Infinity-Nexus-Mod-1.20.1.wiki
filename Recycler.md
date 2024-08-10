@@ -7,7 +7,7 @@
 <h5>O Reciclador tem um único proposito, destruir qualquer item no slot de entrada para obter <img src= "https://imgur.com/iBApo7g.png" alt="Residual Matter" width="24" height="24"> Matéria Residual<br>
 A Chance de obtenção de Matéria Residual é de 5% independendo do nível do Reciclador.<br>
 
-<h4><img src= "https://imgur.com/iBApo7g.png" alt="Residual Matter" width="24" height="24"> Matéria Residual usado no <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Recycler">Condensador de Matéria</a> para produção de <img src= "https://imgur.com/cRJorWP.png" alt="Unstable Matter" width="24" height="24"> Matéria Instavel.
+<h4><img src= "https://imgur.com/iBApo7g.png" alt="Residual Matter" width="24" height="24"> Matéria Residual usado no <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Matter Condenser">Condensador de Matéria</a> para produção de <img src= "https://imgur.com/cRJorWP.png" alt="Unstable Matter" width="24" height="24"> Matéria Instavel.
 </h4>
 </h5>
 
