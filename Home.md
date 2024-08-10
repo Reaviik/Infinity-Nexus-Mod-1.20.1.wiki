@@ -25,10 +25,12 @@
 <h5>Cálculo de Velocidade = Tempo da receita -= (Tempo da Receita / 2) * Quantidade de Upgrade de Velocidade</h5>
 <h5>Cálculo de Energia = Em Atualização</h5>
 
- <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Generator">
-  <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48"><p>Gerador</p>
-  </img>
- </a>
+<nav>
+  <ul>
+    <li><img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48"></li>
+    <li><a href="#">Gerador</a></li>
+  </ul>
+</nav>
 
  <img src= "https://imgur.com/8aEwnHP.png" alt="Press" width="48" height="48">Prença</img>
 <h5>Uma prensa simples que usa um molde <img src= "https://i.imgur.com/mhxNfeC.png" alt="Molde de Fio" width="48" height="48"><img src= "https://i.imgur.com/TOKCqDq.png" alt="Molde de Parafuso" width="48" height="48"><img src= "https://i.imgur.com/s92FPqU.png" alt="Molde de Vareta" width="48" height="48"><img src= "https://i.imgur.com/ycLe7FC.png" alt="Molde de Placa" width="48" height="48">para de ouro para prensar recursos.</h5>
