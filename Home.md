@@ -31,7 +31,7 @@
 
 <p><span><img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Generator">Gerador</a></span></p>
 <p><span><img src= "https://imgur.com/8aEwnHP.png" alt="Press" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Press">Prença</a></span></p>
-<p><span><img src= "https://imgur.com/C0nMI0H.png" alt="Crusher" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Crusher">Esmagador</a></span></p>
+<p><span><img src= "https://imgur.com/C0nMI0H.png" alt="Crusher" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Crusher">Triturador</a></span></p>
 <p><span><img src= "https://i.imgur.com/dUDtCBh.png" alt="Squeezer" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Squeezer">Espremedor</a></span></p>
 <p><span><img src= "https://i.imgur.com/S1UeAcI.png.png" alt="Smeltery" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Smeltery">Fundição</a></span></p>
 <p><span><img src= "https://imgur.com/WVMnWal.png" alt="Mob Crusher" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Mob Crusher">Esmagador de Monstros</a></span></p>
