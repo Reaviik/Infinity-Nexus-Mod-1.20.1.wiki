@@ -4,15 +4,15 @@
 
 <h2 class="heading-element">Máquinas</h2>
 <h3 style="color:#a83234";>Todas as máquinas necessitam de componente para trabalhar<br></br>
-<img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24"><h5>Durabilidade = 1000</h5>
-<img src= "https://imgur.com/iWbuhmb.png" alt="Componente Básico" width="24" height="24"><h5>Durabilidade = 2000</h5>
-<img src= "https://imgur.com/OaN4FCt.png" alt="Componente Reforçado" width="24" height="24">Durabilidade = 4000<h5></h5>
-<img src= "https://imgur.com/Srisy5W.png" alt="Componente Lógico" width="24" height="24"><h5>Durabilidade = 8000</h5>
-<img src= "https://imgur.com/LEFISHL.png" alt="Componente Avançado" width="24" height="24"><h5>Durabilidade = 16000</h5>
-<img src= "https://imgur.com/NbHOzFe.png" alt="Componente Refinado" width="24" height="24"><h5>Durabilidade = 32000</h5>
-<img src= "https://imgur.com/IumYCaA.png" alt="Componente Integral" width="24" height="24"><h5>Durabilidade = 64000</h5>
-<img src= "https://imgur.com/lm7ufqD.png" alt="Componente Infinity" width="24" height="24"><h5>Durabilidade = Infinita</h5>
-<img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24"><h5>Usos = 10</h5>
+<img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24">Durabilidade = 1000<br>
+<img src= "https://imgur.com/iWbuhmb.png" alt="Componente Básico" width="24" height="24">Durabilidade = 2000<br>
+<img src= "https://imgur.com/OaN4FCt.png" alt="Componente Reforçado" width="24" height="24">Durabilidade = 4000<br>
+<img src= "https://imgur.com/Srisy5W.png" alt="Componente Lógico" width="24" height="24">Durabilidade = 8000<br>
+<img src= "https://imgur.com/LEFISHL.png" alt="Componente Avançado" width="24" height="24">Durabilidade = 16000<br>
+<img src= "https://imgur.com/NbHOzFe.png" alt="Componente Refinado" width="24" height="24">Durabilidade = 32000<br>
+<img src= "https://imgur.com/IumYCaA.png" alt="Componente Integral" width="24" height="24">Durabilidade = 64000<br>
+<img src= "https://imgur.com/lm7ufqD.png" alt="Componente Infinity" width="24" height="24">Durabilidade = Infinita<br>
+<img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24">Usos = 10<br>
 <h5>Sendo o Componente Ancestral encontrado apenas em templos do deserto em areia suspeita</h5><br>
 <h5>E podendo se tornar infinito apenas usando um componente Infinity <img src= "https://imgur.com/lm7ufqD.png" alt="Componente Infinity" width="24" height="24"> na mão esquerda e o Ancestral <img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24"> na mão direita, isso consumira o componente Infinity e fará com que o componente Ancestral tenha usos ilimitados.</h5>
 </h3>
