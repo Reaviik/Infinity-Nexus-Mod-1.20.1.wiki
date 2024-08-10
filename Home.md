@@ -3,7 +3,7 @@
 ///////////////////////////--  EM CONSTRUÇÃO  --////////////////////////////
 
 <h2 class="heading-element">Máquinas</h2>
-<h3 style="color:#a83234";>Todas as máquinas necessitam de componente para trabalhar
+<h3 style="color:#a83234";>Todas as máquinas necessitam de componente para trabalhar<br>
 <img src= "https://i.imgur.com/TOKCqDq.png" alt="Molde de Parafuso" width="48" height="48">
 <img src= "https://i.imgur.com/TOKCqDq.png" alt="Molde de Parafuso" width="48" height="48">
 <img src= "https://i.imgur.com/TOKCqDq.png" alt="Molde de Parafuso" width="48" height="48">
