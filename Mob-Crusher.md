@@ -25,8 +25,8 @@ Drops: A quantidade depende do nível do componente instalado similar a +1 níve
 </h5>
 
 <h4>Ampliações aceitas<br>
-<img src= "https://imgur.com/4lxYpTP.png" alt="Upgrade de Velocidade" width="24" height="24">Quantidade Máxima = 16 (4x4)<br>
-<img src= "https://imgur.com/bVI5tVi.png" alt="Upgrade de Força" width="24" height="24">Quantidade Máxima = 16 (4x4)<br>
-<img src= "https://imgur.com/w6Xg6Q9.png" alt="Upgrade de Ruidos" width="24" height="24">Quantidade Máxima = 1 (1x1)<br>
-<img src= "https://i.imgur.com/fnScS7O.png" alt="Linking Tool" width="24" height="24">Ferramenta de Ligação<br>
+<img src= "https://imgur.com/4lxYpTP.png" alt=" Upgrade de Velocidade" width="24" height="24">Quantidade Máxima = 16 (4x4)<br>
+<img src= "https://imgur.com/bVI5tVi.png" alt=" Upgrade de Força" width="24" height="24">Quantidade Máxima = 16 (4x4)<br>
+<img src= "https://imgur.com/w6Xg6Q9.png" alt=" Upgrade de Ruidos" width="24" height="24">Quantidade Máxima = 1 (1x1)<br>
+<img src= "https://i.imgur.com/fnScS7O.png" alt=" Linking Tool" width="24" height="24">Ferramenta de Ligação<br>
 </h4>
