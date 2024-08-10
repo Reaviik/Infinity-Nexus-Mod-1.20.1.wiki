@@ -1,2 +1,2 @@
- <div class="d-flex flex-nowrap flex-justify-end mb-3  container-xl  px-3 px-lg-5" style="gap: 1rem;"><h1 class="mb-2 d-flex"><img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48">Gerador</img></h1></div>
+ <div class="d-flex flex-nowrap flex-justify-end mb-3  container-xl  px-3 px-lg-5"><h1 class="mb-2 d-flex"><img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48">Gerador</img></h1></div>
 <h5>Este gerador movido a combustível sólido de qualquer tipo gera FE/t baseado no componente instalado nele, indo de 30FE/t com o componente nível 1 e 270FE/t usando o Componente Ancestral (nível 9), Basicamente cada nível aumenta 30FR/t</h5>
