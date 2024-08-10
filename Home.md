@@ -38,14 +38,12 @@
 <p><span><img src= "https://i.imgur.com/dUDtCBh.png" alt="Squeezer" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Squeezer">Espremedor</a></span></p>
 <p><span><img src= "https://i.imgur.com/S1UeAcI.png.png" alt="Smeltery" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Smeltery">Fundição</a></span></p>
 <p><span><img src= "https://imgur.com/WVMnWal.png" alt="Mob Crusher" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Mob Crusher">Esmagador de Monstros</a></span></p>
+<p><span><img src= "https://imgur.com/qP9zM37.png" alt="Assembler" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Assembler">Montadora</a></span></p>
+<p><span><img src= "https://imgur.com/HZYL5JJ.png" alt="Recycler" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Recycler">Reciclador</a></span></p>
+<p><span><img src= "https://imgur.com/XwlMsmS.png" alt="Condenser" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Condenser">Condensador</a></span></p>
 
  <img src= "https://imgur.com/SenNxfa.png" alt="Miner" width="48" height="48">Mineradora</img>
 
- <img src= "https://imgur.com/qP9zM37.png" alt="Assembler" width="48" height="48">Montadora</img>
-
- <img src= "https://imgur.com/XwlMsmS.png" alt="Condenser" width="48" height="48">Condensador</img>
-
- <img src= "https://imgur.com/HZYL5JJ.png" alt="Recycler" width="48" height="48">Reciclador</img>
 
  <img src= "https://imgur.com/j569XE1.png" alt="Solar Pane" width="48" height="48">Painel Solar</img>
 <ul>
