@@ -3,4 +3,15 @@
    <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48">Gerador</img>
   </h1>
  </div>
+<h4>
+ <img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24">  Geração por Tick = 30<br>
+ <img src= "https://imgur.com/iWbuhmb.png" alt="Componente Básico" width="24" height="24">  Geração por Tick = 60<br>
+ <img src= "https://imgur.com/OaN4FCt.png" alt="Componente Reforçado" width="24" height="24">  Geração por Tick = 90<br>
+ <img src= "https://imgur.com/Srisy5W.png" alt="Componente Lógico" width="24" height="24">  Geração por Tick = 120<br>
+ <img src= "https://imgur.com/LEFISHL.png" alt="Componente Avançado" width="24" height="24">  Geração por Tick = 150<br>
+ <img src= "https://imgur.com/NbHOzFe.png" alt="Componente Refinado" width="24" height="24">  Geração por Tick = 180<br>
+ <img src= "https://imgur.com/IumYCaA.png" alt="Componente Integral" width="24" height="24">  Geração por Tick = 110<br>
+ <img src= "https://imgur.com/lm7ufqD.png" alt="Componente Infinity" width="24" height="24">  Geração por Tick = 240<br>
+ <img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24">  Geração por Tick = 270<br>
+<h4>
 <h5>Este gerador movido a combustível sólido de qualquer tipo gera FE/t baseado no componente instalado nele, indo de 30FE/t com o componente nível 1 e 270FE/t usando o Componente Ancestral (nível 9), Basicamente cada nível aumenta 30FR/t</h5>
