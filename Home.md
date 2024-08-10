@@ -3,7 +3,7 @@
 ///////////////////////////--  EM CONSTRUÇÃO  --////////////////////////////
 
 <h2 class="heading-element">Máquinas</h2>
-<h3 style="color:#a83234";>Todas as máquinas necessitam de componente do biblioteca Infinity Nexus Core para trabalhar</h3><br></br>
+<h3 style="color:#a83234";>Todas as máquinas necessitam de componente do biblioteca Infinity Nexus Core para trabalhar</h3>
 <h4>
 <img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24">  Durabilidade = 1000<br>
 <img src= "https://imgur.com/iWbuhmb.png" alt="Componente Básico" width="24" height="24">  Durabilidade = 2000<br>
