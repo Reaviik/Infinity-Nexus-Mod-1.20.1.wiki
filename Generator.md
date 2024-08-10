@@ -16,3 +16,8 @@
  <img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24">  Geração por Tick = 270<br>
 <h4>
 <h5>Este gerador movido a combustível sólido de qualquer tipo gera FE/t baseado no componente instalado nele, indo de 30FE/t com o componente nível 1 e 270FE/t usando o Componente Ancestral (nível 9), Basicamente cada nível aumenta 30FR/t</h5>
+
+<div>
+ <h3>Exemplo de Craft</h3>
+ <img src="https://imgur.com/RnjuWnU.png" alt="Molde de Fio" width="480" height="240"></img>
+<div>
