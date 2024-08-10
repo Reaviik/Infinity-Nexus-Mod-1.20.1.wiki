@@ -19,5 +19,5 @@
 
 <div>
  <h3>Exemplo de Craft</h3>
- <img src="https://imgur.com/RnjuWnU.png" alt="Molde de Fio" width="480" height="240"></img>
+ <img src="https://imgur.com/RnjuWnU.png" alt="Molde de Fio" width="480" height="220"></img>
 <div>
