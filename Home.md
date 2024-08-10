@@ -7,7 +7,7 @@
 <img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="48" height="48">
 <img src= "https://imgur.com/iWbuhmb.png" alt="Componente Básico" width="48" height="48">
 <img src= "https://imgur.com/OaN4FCt.png" alt="Componente Reforçado" width="48" height="48">
-<img src= "https://imgur.com/NbHOzFe.png" alt="Componente Lógico" width="48" height="48">
+<img src= "https://imgur.com/Srisy5W.png" alt="Componente Lógico" width="48" height="48">
 <img src= "https://imgur.com/LEFISHL.png" alt="Componente Avançado" width="48" height="48">
 <img src= "https://imgur.com/NbHOzFe.png" alt="Componente Refinado" width="48" height="48">
 <img src= "https://imgur.com/IumYCaA.png" alt="Componente Integral" width="48" height="48">
