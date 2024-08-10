@@ -1,2 +1,9 @@
- <img src= "https://imgur.com/8aEwnHP.png" alt="Press" width="48" height="48">Prença</img>
+ <div>
+  <h2>
+   <h1>Gerador</h1>
+   <img src= "https://imgur.com/8aEwnHP.png" alt="Press" width="48" height="48"></img>
+  </h2>
+ </div>
+<h4>
+
 <h5>Uma prensa simples que usa um molde <img src= "https://i.imgur.com/mhxNfeC.png" alt="Molde de Fio" width="48" height="48"><img src= "https://i.imgur.com/TOKCqDq.png" alt="Molde de Parafuso" width="48" height="48"><img src= "https://i.imgur.com/s92FPqU.png" alt="Molde de Vareta" width="48" height="48"><img src= "https://i.imgur.com/ycLe7FC.png" alt="Molde de Placa" width="48" height="48">para de ouro para prensar recursos.</h5>
