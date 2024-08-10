@@ -27,8 +27,7 @@
 
 <p><span><img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Generator">Gerador</a></span></p>
 <p><span><img src= "https://imgur.com/8aEwnHP.png" alt="Press" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Press">Prença</a></span></p>
-
- <img src= "https://imgur.com/dUDtCBh.png" alt="Squeezer" width="48" height="48">Espremedor</img>
+<p><span><img src= "https://imgur.com/S1UeAcI.png" alt="Squeezer" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Squeezer">Espremedor</a></span></p>
 
  <img src= "https://imgur.com/S1UeAcI.png" alt="Smeltery" width="48" height="48">Fundição</img>
 
