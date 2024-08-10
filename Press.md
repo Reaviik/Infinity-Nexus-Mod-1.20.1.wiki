@@ -11,7 +11,7 @@
 <img src= "https://i.imgur.com/ycLe7FC.png" alt="Molde de Placa" width="24" height="24">  Molde de Placa<br>
 <img src= "https://imgur.com/xxwm2r1.png" alt="Molde de Lingote" width="24" height="24">  Molde de Lingote<br>
 </h4>
-<h5>Uma prensa simples que usa um molde para de ouro no slot inferior para prensar recursos.</h5>
+<h5>Uma prensa simples que usa um molde de ouro no slot inferior para prensar recursos.</h5>
 
 <div>
  <h3>Exemplo de Craft</h3>
