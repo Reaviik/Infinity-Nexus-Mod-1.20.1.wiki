@@ -1,7 +1,7 @@
  <div>
   <h2>
    <h1>Triturador</h1>
-   <img src= "https://i.imgur.com/dUDtCBh.png" alt="Crusher" width="48" height="48"></img>
+   <img src= "https://imgur.com/C0nMI0H.png" alt="Crusher" width="48" height="48"></img>
   </h2>
  </div>
 <h5>Uma máquina simples que esmaga coisas para extrair óleos ou líquidos.</h5>
@@ -13,5 +13,5 @@
 </h4>
 <div>
  <h3>Exemplo de Craft</h3>
- <img src="https://imgur.com/UBehUrJ.png" alt="Exemplo" width="480" height="240"></img>
+ <img src="https://imgur.com/pCmCve3.png" alt="Exemplo" width="480" height="240"></img>
 <div>
