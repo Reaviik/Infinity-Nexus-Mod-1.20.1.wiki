@@ -1,6 +1,7 @@
  <div>
+  <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48"></img>
   <h1>
-   <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48"></img>Gerador
+   Gerador
   </h1>
  </div>
 <h4>
