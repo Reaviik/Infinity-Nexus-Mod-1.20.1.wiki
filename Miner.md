@@ -22,9 +22,11 @@
 > Componente: Dependendo do nível do componente a estrutura mudara como um todo.<br>
 > Energia: Você pode usar qualquer combustível no slot de combustível ou uma fonte externa de energia.<br>
 > Estrutura: Quando colocada na altura correta e instalado um componente, a mineradora irá exibir o formato para você preencher com blocos de estrutura conforme a lista acima, cada nível requer um novo bloco de estrutura feita com o cristal dropado no nível anterior.<br>
-> Encantamentos: O slot de encantamento pode ser usado para colocar livros ou itens encantado como por exemplo Fortune e Auto-Smelter, porem não funciona com Toque Suave. Mas funciona sem nada também.<br><br>
+> Encantamentos: O slot de encantamento pode ser usado para colocar livros ou itens encantado como por exemplo Fortune e Auto-Smelter, porem não funciona com Toque Suave. Mas funciona sem nada também.<br>
+> Minérios: Os minérios são colocados na parte interna da estrutura e não são consumidos. Blocos com ar (sem blocos) também são "minerados" porem não geram recursos.<br><br>
 
-<font color="#800080">Obs: Coloque a Minerador alta do chão, ela é um multibloco e as dimensões estão acima, ela mostrara a estrutura.</font>
+Obs¹: Coloque a Minerador alta do chão, ela é um multibloco e as dimensões estão acima, ela mostrara a estrutura.<br>
+Obs²: Os cristais são gerados independentemente de ter minerios/ar/blocos errado.
 </h5>
 
 <h4>Ampliações aceitas<br>
