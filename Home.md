@@ -42,14 +42,9 @@
 <p><span><img src= "https://imgur.com/1oLICTN.png" alt="Assembler" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Assembler">Montadora</a></span></p>
 <p><span><img src= "https://imgur.com/TnsGtzC.png" alt="Recycler" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Recycler">Reciclador</a></span></p>
 <p><span><img src= "https://imgur.com/pVMfJjO.png" alt="Matter Condenser" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Matter Condenser">Condensador</a></span></p>
-
- <img src= "https://imgur.com/SJE9SUh.png" alt="Miner" width="48" height="48">Mineradora</img>
-
+<p><span><img src= "https://imgur.com/SJE9SUh.png" alt="Miner" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Miner">Mineradora</a></span></p>
 
  <img src= "https://imgur.com/AN3q52b.png" alt="Solar Pane" width="48" height="48">Painel Solar</img>
 
- <img src= "https://imgur.com/RC2j28f.png" alt="Entity Display" width="48" height="78">Exibidor de Entidades</img>
-
- <img src= "https://imgur.com/CX66Cki.png" alt="Voxel Cube" width="48" height="48">Cubo de Vóxel</img>
 
 
