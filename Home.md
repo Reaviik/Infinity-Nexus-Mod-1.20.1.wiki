@@ -43,8 +43,8 @@
 <p><span><img src= "https://imgur.com/TnsGtzC.png" alt="Recycler" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Recycler">Reciclador</a></span></p>
 <p><span><img src= "https://imgur.com/pVMfJjO.png" alt="Matter Condenser" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Matter Condenser">Condensador</a></span></p>
 <p><span><img src= "https://imgur.com/SJE9SUh.png" alt="Miner" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Miner">Mineradora</a></span></p>
-<p><span><img src= "https://imgur.com/hFahuYA.png" alt="Fermentation Barrel" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Fermentation Barrel">Barril de Fermentação</a></span></p>
 <p><span><img src= "https://imgur.com/TahRXaC.png" alt="Factory" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Factory">Fabrica</a></span></p>
+<p><span><img src= "https://imgur.com/hFahuYA.png" alt="Fermentation Barrel" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Fermentation Barrel">Barril de Fermentação</a></span></p>
 
  <img src= "https://imgur.com/AN3q52b.png" alt="Solar Pane" width="48" height="48">Painel Solar</img>
 
