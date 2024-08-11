@@ -33,31 +33,20 @@
 <h5>Componentes e Ampliações podem ser removidos pela parte de cima das máquinas</h5>
 <h5>Todas as máquinas podem ejetar o(s) item(s) pronto(s) para cima (Em Construção)</h5>
 
-<p><span><img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Generator">Gerador</a></span></p>
-<p><span><img src= "https://imgur.com/8aEwnHP.png" alt="Press" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Press">Prença</a></span></p>
-<p><span><img src= "https://imgur.com/C0nMI0H.png" alt="Crusher" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Crusher">Triturador</a></span></p>
-<p><span><img src= "https://i.imgur.com/dUDtCBh.png" alt="Squeezer" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Squeezer">Espremedor</a></span></p>
-<p><span><img src= "https://i.imgur.com/S1UeAcI.png.png" alt="Smeltery" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Smeltery">Fundição</a></span></p>
-<p><span><img src= "https://imgur.com/WVMnWal.png" alt="Mob Crusher" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Mob Crusher">Esmagador de Monstros</a></span></p>
-<p><span><img src= "https://imgur.com/qP9zM37.png" alt="Assembler" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Assembler">Montadora</a></span></p>
-<p><span><img src= "https://imgur.com/HZYL5JJ.png" alt="Recycler" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Recycler">Reciclador</a></span></p>
-<p><span><img src= "https://imgur.com/XwlMsmS.png" alt="Matter Condenser" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Matter Condenser">Condensador</a></span></p>
+<p><span><img src= "https://imgur.com/yENuczU.png" alt="Generator" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Generator">Gerador</a></span></p>
+<p><span><img src= "https://imgur.com/g1smjLG.png" alt="Press" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Press">Prença</a></span></p>
+<p><span><img src= "https://imgur.com/M7xoOWu.png" alt="Crusher" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Crusher">Triturador</a></span></p>
+<p><span><img src= "https://imgur.com/82Zzc1B.png" alt="Squeezer" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Squeezer">Espremedor</a></span></p>
+<p><span><img src= "https://imgur.com/1v2cLib.png.png" alt="Smeltery" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Smeltery">Fundição</a></span></p>
+<p><span><img src= "https://imgur.com/2Xtsg2E.png" alt="Mob Crusher" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Mob Crusher">Esmagador de Monstros</a></span></p>
+<p><span><img src= "https://imgur.com/1oLICTN.png" alt="Assembler" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Assembler">Montadora</a></span></p>
+<p><span><img src= "https://imgur.com/TnsGtzC.png" alt="Recycler" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Recycler">Reciclador</a></span></p>
+<p><span><img src= "https://imgur.com/pVMfJjO.png" alt="Matter Condenser" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Matter Condenser">Condensador</a></span></p>
 
- <img src= "https://imgur.com/SenNxfa.png" alt="Miner" width="48" height="48">Mineradora</img>
+ <img src= "https://imgur.com/SJE9SUh.png" alt="Miner" width="48" height="48">Mineradora</img>
 
 
- <img src= "https://imgur.com/j569XE1.png" alt="Solar Pane" width="48" height="48">Painel Solar</img>
-<ul>
-<li>
- <img src= "https://imgur.com/7761FPi.png" alt="Quantum Solar Pane" width="48" height="48">Painel Solar Quantico</img>
-</li>
-<li>
- <img src= "https://imgur.com/E7GOYZP.png" alt="Ultimate Solar Pane" width="48" height="48">Painel Solar Ultimate</img>
-</li>
-<li>
- <img src= "https://imgur.com/rconids.png" alt="Advanced Solar Pane" width="48" height="48">Painel Solar Avançado</img>
-</li>
-</ul>
+ <img src= "https://imgur.com/AN3q52b.png" alt="Solar Pane" width="48" height="48">Painel Solar</img>
 
  <img src= "https://imgur.com/RC2j28f.png" alt="Entity Display" width="48" height="78">Exibidor de Entidades</img>
 
