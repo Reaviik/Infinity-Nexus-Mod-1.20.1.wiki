@@ -25,7 +25,7 @@
 > Encantamentos: O slot de encantamento pode ser usado para colocar livros ou itens encantado como por exemplo Fortune e Auto-Smelter, porem não funciona com Toque Suave. Mas funciona sem nada também.<br>
 > Minérios: Os minérios são colocados na parte interna da estrutura e não são consumidos. Blocos com ar (sem blocos) também são "minerados" porem não geram recursos.<br><br>
 
-Obs¹: Coloque a Minerador alta do chão, ela é um multibloco e as dimensões estão acima, ela mostrara a estrutura.<br>
+Obs¹: Coloque a Minerador alta do chão, ela é um multibloco e as dimensões estão acima, ela mostrara a <img src= "https://imgur.com/RslUqvG.png" alt="Cristal de Ambar" width="24" height="24"> estrutura.<br>
 Obs²: Os cristais são gerados independentemente de ter minerios/ar/blocos errado.
 </h5>
 
