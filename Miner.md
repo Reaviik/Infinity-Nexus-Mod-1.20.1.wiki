@@ -17,11 +17,14 @@
  <img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24"> Altura 11º bloco > Área = 11x11x11 > <img src= "https://imgur.com/5SxUb8y.png" alt="Estrutura de Netherite" width="24" height="24">Estrutura de Netherite<br>
 <h4>
 
-<h5>Um potente matador de monstros que não liga para a quantidade de vida do seu inimigo executando os mesmos até 2 blocos acima dele em uma área que depende do componente instalado.<br>
-Tempo de trabalho: a cada 20 Ticks<br>
-Slot da Espada: Em construção.<br>
-Experiencia: é adicionada ao tanque como se fosse um player a matar o monstro sem encantamentos (Por Enquanto)<br>
-Drops: A quantidade depende do nível do componente instalado similar a +1 nível de Saque para cada componente.
+<h5>Uma espaçosa porem poderosa mineradora (geradora de recursos). Além de não fazer buracos enormes também evita de você ter que estar toda hora procurando o mesmo recurso, uma vez colocar um bloco de Minério de Ferro (exemplo) em baixo da mineradora ela o minerará eternamente se estiver tudo correto.<br>
+<h4>Requisitos</h4><br>
+> Componente: Dependendo do nível do componente a estrutura mudara como um todo.<br>
+> Energia: Você pode usar qualquer combustível no slot de combustível ou uma fonte externa de energia.<br>
+> Estrutura: Quando colocada na altura correta e instalado um componente, a mineradora irá exibir o formato para você preencher com blocos de estrutura conforme a lista acima, cada nível requer um novo bloco de estrutura feita com o cristal dropado no nível anterior.<br>
+> Encantamentos: O slot de encantamento pode ser usado para colocar livros ou itens encantado como por exemplo Fortune e Auto-Smelter, porem não funciona com Toque Suave. Mas funciona sem nada também.<br><br>
+
+Obs: Coloque a Minerador alta do chão, ela é um multibloco e as dimensões estão acima, ela mostrara a estrutura.
 </h5>
 
 <h4>Ampliações aceitas<br>
