@@ -1,7 +1,7 @@
  <div>
   <h2>
    <h1>Prença</h1>
-   <img src= "https://imgur.com/8aEwnHP.png" alt="Press" width="48" height="48"></img>
+   <img src= "https://imgur.com/g1smjLG.png" alt="Press" width="48" height="48"></img>
   </h2>
  </div>
 <h4>
