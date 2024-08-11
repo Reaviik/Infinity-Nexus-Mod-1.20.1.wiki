@@ -6,11 +6,11 @@
  </div>
 
 <h4>
- <img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24"> Altura  5º bloco > Área =  5x5x5 > Estrutura <img src= "https://imgur.com/qESbOIC.png" alt="Estrutura de Madeira" width="24" height="24"> Estrutura de Madeira<br>
- <img src= "https://imgur.com/iWbuhmb.png" alt="Componente Básico" width="24" height="24"> Altura  5º bloco > Área =  5x5x5 > Estrutura <img src= "https://imgur.com/etfiyzl.png" alt="Estrutura de Pedra" width="24" height="24">Estrutura de Pedra<br>
- <img src= "https://imgur.com/OaN4FCt.png" alt="Componente Reforçado" width="24" height="24"> Altura  7º bloco > Área =  7x7x7 > Estrutura <img src= "https://imgur.com/iv6PULw.png" alt="Estrutura de Cobre" width="24" height="24">Estrutura de Cobre<br>
- <img src= "https://imgur.com/Srisy5W.png" alt="Componente Lógico" width="24" height="24"> Altura  7º bloco > Área =  7x7x7 Estrutura <img src= "https://imgur.com/zZ71Tp1.png" alt="Estrutura de Ferro" width="24" height="24">Estrutura de Ferro<br>
- <img src= "https://imgur.com/LEFISHL.png" alt="Componente Avançado" width="24" height="24"> Altura  9º bloco > Área =  9x9x9 > Estrutura <img src= "https://imgur.com/S0J1BqA.png" alt="Estrutura de Ouro" width="24" height="24">Estrutura de Ouro<br>
+ <img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24"> Altura‎ ‎ 5º bloco > Área =‎ ‎ 5x5x5 > Estrutura <img src= "https://imgur.com/qESbOIC.png" alt="Estrutura de Madeira" width="24" height="24"> Estrutura de Madeira<br>
+ <img src= "https://imgur.com/iWbuhmb.png" alt="Componente Básico" width="24" height="24"> Altura‎ ‎ 5º bloco > Área =‎ ‎ 5x5x5 > Estrutura <img src= "https://imgur.com/etfiyzl.png" alt="Estrutura de Pedra" width="24" height="24">Estrutura de Pedra<br>
+ <img src= "https://imgur.com/OaN4FCt.png" alt="Componente Reforçado" width="24" height="24"> Altura‎ ‎ 7º bloco > Área =‎ ‎ 7x7x7 > Estrutura <img src= "https://imgur.com/iv6PULw.png" alt="Estrutura de Cobre" width="24" height="24">Estrutura de Cobre<br>
+ <img src= "https://imgur.com/Srisy5W.png" alt="Componente Lógico" width="24" height="24"> Altura‎ ‎ 7º bloco > Área =‎ ‎ 7x7x7 > Estrutura <img src= "https://imgur.com/zZ71Tp1.png" alt="Estrutura de Ferro" width="24" height="24">Estrutura de Ferro<br>
+ <img src= "https://imgur.com/LEFISHL.png" alt="Componente Avançado" width="24" height="24"> Altura‎ ‎ 9º bloco > Área =‎ ‎ 9x9x9 > Estrutura <img src= "https://imgur.com/S0J1BqA.png" alt="Estrutura de Ouro" width="24" height="24">Estrutura de Ouro<br>
  <img src= "https://imgur.com/NbHOzFe.png" alt="Componente Refinado" width="24" height="24"> Altura  9º bloco > Área =  9x9x9 > Estrutura <img src= "https://imgur.com/zZ71Tp1.png" alt="Estrutura de Quartzo" width="24" height="24">Estrutura de Quartzo<br>
  <img src= "https://imgur.com/IumYCaA.png" alt="Componente Integral" width="24" height="24"> Altura 11º bloco > Área = 11x11x11 > Estrutura <img src= "https://imgur.com/IITcomF.png" alt="Estrutura de Diamante" width="24" height="24">Estrutura de Diamante<br>
  <img src= "https://imgur.com/lm7ufqD.png" alt="Componente Infinity" width="24" height="24"> Altura 11º bloco > Área = 11x11x11 > Estrutura <img src= "https://imgur.com/ihYNpGj.png" alt="Estrutura de Esmeralda" width="24" height="24">Estrutura de Esmeralda<br>
