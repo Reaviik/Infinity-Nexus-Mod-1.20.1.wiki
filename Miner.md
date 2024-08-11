@@ -6,7 +6,7 @@
  </div>
 
 <h4>
- <img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24"> Altura‎ ‎‎  ‎‎ 5º bloco > Área =‎‎ ‎ 5x5x5 > <img src= "https://imgur.com/qESbOIC.png" alt="Estrutura de Madeira" width="24" height="24"> Estrutura de Madeira<br>
+ <img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24"> Altura‎ ‎‎  ‎‎ 5º bloco > Área =‎‎ ‎ 5x5x5 > <img src= "https://imgur.com/qESbOIC.png" alt="Estrutura de Madeira" width="24" height="24"> Estrutura de Madeira > <br>   <img src= "https://imgur.com/qESbOIC.png" alt="Estrutura de Madeira" width="24" height="24">
  <img src= "https://imgur.com/iWbuhmb.png" alt="Componente Básico" width="24" height="24"> Altura‎ ‎ ‎ 5º bloco > Área =‎ ‎ 5x5x5 > <img src= "https://imgur.com/etfiyzl.png" alt="Estrutura de Pedra" width="24" height="24">Estrutura de Pedra<br>
  <img src= "https://imgur.com/OaN4FCt.png" alt="Componente Reforçado" width="24" height="24"> Altura‎ ‎ ‎ 7º bloco > Área =‎ ‎ 7x7x7 > <img src= "https://imgur.com/iv6PULw.png" alt="Estrutura de Cobre" width="24" height="24">Estrutura de Cobre<br>
  <img src= "https://imgur.com/Srisy5W.png" alt="Componente Lógico" width="24" height="24"> Altura‎ ‎ ‎ 7º bloco > Área =‎ ‎ 7x7x7 > <img src= "https://imgur.com/zZ71Tp1.png" alt="Estrutura de Ferro" width="24" height="24">Estrutura de Ferro<br>
