@@ -18,7 +18,7 @@
 <h4>
 
 <h5>Uma espaçosa porem poderosa mineradora (geradora de recursos). Além de não fazer buracos enormes também evita de você ter que estar toda hora procurando o mesmo recurso, uma vez colocar um bloco de Minério de Ferro (exemplo) em baixo da mineradora ela o minerará eternamente se estiver tudo correto.<br>
-<h4>Requisitos</h4><br>
+<h4>Requisitos</h4>
 > Componente: Dependendo do nível do componente a estrutura mudara como um todo.<br>
 > Energia: Você pode usar qualquer combustível no slot de combustível ou uma fonte externa de energia.<br>
 > Estrutura: Quando colocada na altura correta e instalado um componente, a mineradora irá exibir o formato para você preencher com blocos de estrutura conforme a lista acima, cada nível requer um novo bloco de estrutura feita com o cristal dropado no nível anterior.<br>
