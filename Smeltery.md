@@ -1,7 +1,7 @@
  <div>
   <h2>
    <h1>Fundidora de Ligas</h1>
-   <img src= "https://imgur.com/S1UeAcI.png" alt="Press" width="48" height="48"></img>
+   <img src= "https://imgur.com/1v2cLib.png" alt="Press" width="48" height="48"></img>
   </h2>
  </div>
 
