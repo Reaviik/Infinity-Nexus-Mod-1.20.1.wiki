@@ -1,7 +1,7 @@
  <div>
   <h2>
    <h1>Reciclador</h1>
-   <img src= "https://i.imgur.com/HZYL5JJ.png" alt="Recycler" width="48" height="48"></img>
+   <img src= "https://imgur.com/TnsGtzC.png" alt="Recycler" width="48" height="48"></img>
   </h2>
  </div>
 <h5>O Reciclador tem um único proposito, destruir qualquer item no slot de entrada para obter <img src= "https://imgur.com/iBApo7g.png" alt="Residual Matter" width="24" height="24"> Matéria Residual<br>
