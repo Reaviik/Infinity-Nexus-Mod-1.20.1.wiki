@@ -1,7 +1,7 @@
  <div>
   <h2>
    <h1>Montadora</h1>
-   <img src= "https://i.imgur.com/qP9zM37.png" alt="Assembler" width="48" height="48"></img>
+   <img src= "https://imgur.com/1oLICTN.png" alt="Assembler" width="48" height="48"></img>
   </h2>
  </div>
 <h5>Com 8 slots de entrada esta maquina consegue montar peças complexas como estruturas de vário tipos. Possui também um tanque de fluidos para lubrificação que ajuda na velocidade de trabalho.<br>
