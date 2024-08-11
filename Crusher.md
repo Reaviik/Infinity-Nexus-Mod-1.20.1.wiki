@@ -1,7 +1,7 @@
  <div>
   <h2>
    <h1>Triturador</h1>
-   <img src= "https://imgur.com/C0nMI0H.png" alt="Crusher" width="48" height="48"></img>
+   <img src= "https://imgur.com/M7xoOWu.png" alt="Crusher" width="48" height="48"></img>
   </h2>
  </div>
 <h5>Este Triturador é capaz de moer qualquer coisa como minérios, gemas e rochas, e dependendo da receita ainda pode ter uma saída a mais a cada 2 níveis.</h5>
