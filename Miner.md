@@ -6,15 +6,15 @@
  </div>
 
 <h4>
- <img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24">  Área de ação = 1x2x1<br>
- <img src= "https://imgur.com/iWbuhmb.png" alt="Componente Básico" width="24" height="24">  Área de ação = 3x2x3<br>
- <img src= "https://imgur.com/OaN4FCt.png" alt="Componente Reforçado" width="24" height="24">  Área de ação = 5x2x5<br>
- <img src= "https://imgur.com/Srisy5W.png" alt="Componente Lógico" width="24" height="24">  Área de ação = 7x2x7<br>
- <img src= "https://imgur.com/LEFISHL.png" alt="Componente Avançado" width="24" height="24">  Área de ação = 9x2x9<br>
- <img src= "https://imgur.com/NbHOzFe.png" alt="Componente Refinado" width="24" height="24">  Área de ação = 11x2x11<br>
- <img src= "https://imgur.com/IumYCaA.png" alt="Componente Integral" width="24" height="24">  Área de ação = 13x2x13<br>
- <img src= "https://imgur.com/lm7ufqD.png" alt="Componente Infinity" width="24" height="24">  Área de ação = 15x2x15<br>
- <img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24">  Área de ação = 17x2x17<br>
+ <img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24"> Altura 5º bloco > Área = 5x5x5<br>
+ <img src= "https://imgur.com/iWbuhmb.png" alt="Componente Básico" width="24" height="24"> Altura 5º bloco > Área = 5x5x5<br>
+ <img src= "https://imgur.com/OaN4FCt.png" alt="Componente Reforçado" width="24" height="24"> Altura 7º bloco > Área = 7x7x7<br>
+ <img src= "https://imgur.com/Srisy5W.png" alt="Componente Lógico" width="24" height="24"> Altura 7º bloco > Área = 7x7x7<br>
+ <img src= "https://imgur.com/LEFISHL.png" alt="Componente Avançado" width="24" height="24"> Altura 9º bloco > Área = 9x9x9<br>
+ <img src= "https://imgur.com/NbHOzFe.png" alt="Componente Refinado" width="24" height="24"> Altura 9º bloco > Área = 9x9x9<br>
+ <img src= "https://imgur.com/IumYCaA.png" alt="Componente Integral" width="24" height="24"> Altura 11º bloco > Área = 11x11x11<br>
+ <img src= "https://imgur.com/lm7ufqD.png" alt="Componente Infinity" width="24" height="24"> Altura 11º bloco > Área = 11x11x11<br>
+ <img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24"> Altura 11º bloco > Área = 11x11x11<br>
 <h4>
 
 <h5>Um potente matador de monstros que não liga para a quantidade de vida do seu inimigo executando os mesmos até 2 blocos acima dele em uma área que depende do componente instalado.<br>
