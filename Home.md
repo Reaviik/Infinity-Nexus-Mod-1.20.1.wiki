@@ -2,7 +2,7 @@
 
 ///////////////////////////--  EM CONSTRUÇÃO  --////////////////////////////
 
-<h2 class="heading-element">Máquinas</h2>
+<h2 class="heading-element">Componentes</h2>
 <h3 style="color:#a83234";>Todas as máquinas necessitam de componente do biblioteca <a href="https://www.curseforge.com/minecraft/mc-mods/infinity-nexus-core">Infinity Nexus Core</a> para trabalhar</h3>
 <h4>
 <img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24">  Durabilidade = 1000<br>
@@ -16,6 +16,7 @@
 <img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24">   Usos = 10<br>
 <h5>Sendo o Componente Ancestral encontrado apenas em templos do deserto em areia suspeita. E pode se tornar infinito apenas usando um componente Infinity <img src= "https://imgur.com/lm7ufqD.png" alt="Componente Infinity" width="24" height="24"> na mão esquerda e o Ancestral <img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24"> na mão direita, isso consumira o componente Infinity e fará com que o componente Ancestral tenha usos ilimitados.</h5>
 </h4>
+<h2 class="heading-element">Ampliações e Utilitários</h2>
 <h3 style="color:#a83234";>Quase todas as máquinas podem ser aprimoradas em velocidade, consumo de energia e ruido</h3>
 <h4>
 <img src= "https://imgur.com/4lxYpTP.png" alt="Upgrade de Velocidade" width="24" height="24">  Quantidade Máxima = 16<br>
@@ -33,6 +34,7 @@
 <h5>Componentes e Ampliações podem ser removidos pela parte de cima das máquinas</h5>
 <h5>Todas as máquinas podem ejetar o(s) item(s) pronto(s) para cima (Em Construção)</h5>
 
+<h2 class="heading-element">Máquinas</h2>
 <p><span><img src= "https://imgur.com/yENuczU.png" alt="Generator" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Generator">Gerador</a></span></p>
 <p><span><img src= "https://imgur.com/g1smjLG.png" alt="Press" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Press">Prença</a></span></p>
 <p><span><img src= "https://imgur.com/M7xoOWu.png" alt="Crusher" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Crusher">Triturador</a></span></p>
