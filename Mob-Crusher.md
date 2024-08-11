@@ -1,7 +1,7 @@
  <div>
   <h2>
    <h1>Matador de Mobs</h1>
-   <img src= "https://imgur.com/WVMnWal.png" alt="Press" width="48" height="48"></img>
+   <img src= "https://imgur.com/2Xtsg2E.png" alt="Press" width="48" height="48"></img>
   </h2>
  </div>
 
