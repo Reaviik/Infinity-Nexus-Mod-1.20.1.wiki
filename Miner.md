@@ -24,7 +24,7 @@
 > Estrutura: Quando colocada na altura correta e instalado um componente, a mineradora irá exibir o formato para você preencher com blocos de estrutura conforme a lista acima, cada nível requer um novo bloco de estrutura feita com o cristal dropado no nível anterior.<br>
 > Encantamentos: O slot de encantamento pode ser usado para colocar livros ou itens encantado como por exemplo Fortune e Auto-Smelter, porem não funciona com Toque Suave. Mas funciona sem nada também.<br><br>
 
-<h5 style=”color:blue”>Obs: Coloque a Minerador alta do chão, ela é um multibloco e as dimensões estão acima, ela mostrara a estrutura.</h5>
+<p style=”color:blue”>Obs: Coloque a Minerador alta do chão, ela é um multibloco e as dimensões estão acima, ela mostrara a estrutura.</p>
 </h5>
 
 <h4>Ampliações aceitas<br>
