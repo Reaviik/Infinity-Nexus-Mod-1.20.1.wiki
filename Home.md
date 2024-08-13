@@ -2,7 +2,7 @@
 
 ///////////////////////////--  EM CONSTRUÇÃO  --////////////////////////////
 
-<h1>Algumas Funções são suportadas apenas da versão 3.0.0 para cima.<h1>
+<h3>Algumas Funções são suportadas apenas da versão 3.0.0 para cima.<h3>
 
 <h2 class="heading-element">Componentes</h2>
 <h3 style="color:#a83234";>Todas as máquinas necessitam de componente do biblioteca <a href="https://www.curseforge.com/minecraft/mc-mods/infinity-nexus-core">Infinity Nexus Core</a> para trabalhar</h3>
