@@ -35,5 +35,5 @@ Obs²: Os cristais são gerados independentemente de ter minerios/ar/blocos erra
 <img src= "https://imgur.com/w6Xg6Q9.png" alt="Upgrade de Ruidos" width="24" height="24"> Quantidade Máxima = 1 (1x1)<br>
 <img src= "https://imgur.com/9UWpWdx.png" alt="Upgrade de Ejeção" width="24" height="24"> Quantidade Máxima = 1<br>
 <img src= "https://i.imgur.com/fnScS7O.png" alt="Linking Tool" width="24" height="24"> Ferramenta de Ligação<br>
-<img src= "https://media.forgecdn.net/attachments/948/118/2024-08-23_09.png" alt="Press" width="48" height="48"></img>
+<img src= "https://media.forgecdn.net/attachments/948/118/2024-08-23_09.png" alt="Miner" width="480" height="320"></img>
 </h4>
