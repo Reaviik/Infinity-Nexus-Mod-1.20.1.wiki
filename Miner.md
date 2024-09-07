@@ -36,3 +36,4 @@ Obs²: Os cristais são gerados independentemente de ter minerios/ar/blocos erra
 <img src= "https://imgur.com/9UWpWdx.png" alt="Upgrade de Ejeção" width="24" height="24"> Quantidade Máxima = 1<br>
 <img src= "https://i.imgur.com/fnScS7O.png" alt="Linking Tool" width="24" height="24"> Ferramenta de Ligação<br>
 </h4>
+<img src= "https://media.forgecdn.net/attachments/948/118/2024-08-23_09.png" alt="Cristal de Ambar" width="240" height="150"> 
