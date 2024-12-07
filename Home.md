@@ -1,56 +1,145 @@
-<h1 class="heading-element">Bem vindo a Wiki do Infinity Nexus Mod 1.20.1!</h1>
+# Bem vindo a Wiki do Infinity Nexus Mod 1.20.1!
 
 ///////////////////////////--  EM CONSTRUÇÃO  --////////////////////////////
 
-<h3>Algumas Funções são suportadas apenas da versão 3.0.0 para cima.<h3>
+### Algumas Funções são suportadas apenas da versão 3.0.0 para cima.
 
-<h2 class="heading-element">Componentes</h2>
-<h3 style="color:#a83234";>Todas as máquinas necessitam de componente do biblioteca <a href="https://www.curseforge.com/minecraft/mc-mods/infinity-nexus-core">Infinity Nexus Core</a> para trabalhar</h3>
-<h4>
-<img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24">  Durabilidade = 1000<br>
-<img src= "https://imgur.com/iWbuhmb.png" alt="Componente Básico" width="24" height="24">  Durabilidade = 2000<br>
-<img src= "https://imgur.com/OaN4FCt.png" alt="Componente Reforçado" width="24" height="24">  Durabilidade = 4000<br>
-<img src= "https://imgur.com/Srisy5W.png" alt="Componente Lógico" width="24" height="24">  Durabilidade = 8000<br>
-<img src= "https://imgur.com/LEFISHL.png" alt="Componente Avançado" width="24" height="24">  Durabilidade = 16000<br>
-<img src= "https://imgur.com/NbHOzFe.png" alt="Componente Refinado" width="24" height="24">  Durabilidade = 32000<br>
-<img src= "https://imgur.com/IumYCaA.png" alt="Componente Integral" width="24" height="24">  Durabilidade = 64000<br>
-<img src= "https://imgur.com/lm7ufqD.png" alt="Componente Infinity" width="24" height="24">  Durabilidade = Infinita<br>
-<img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24">   Usos = 10<br>
-<h5>Sendo o Componente Ancestral encontrado apenas em templos do deserto em areia suspeita. E pode se tornar infinito apenas usando um componente Infinity <img src= "https://imgur.com/lm7ufqD.png" alt="Componente Infinity" width="24" height="24"> na mão esquerda e o Ancestral <img src= "https://imgur.com/HIUXqsa.png" alt="Componente Ancestral" width="24" height="24"> na mão direita, isso consumira o componente Infinity e fará com que o componente Ancestral tenha usos ilimitados.</h5>
-</h4>
-<h2 class="heading-element">Ampliações e Utilitários</h2>
-<h3 style="color:#a83234";>Quase todas as máquinas podem ser aprimoradas em velocidade, consumo de energia e ruido</h3>
-<h4>
-<img src= "https://imgur.com/4lxYpTP.png" alt="Upgrade de Velocidade" width="24" height="24">  Quantidade Máxima = 16<br>
-<img src= "https://imgur.com/bVI5tVi.png" alt="Upgrade de Força" width="24" height="24">  Quantidade Máxima = 16<br>
-<img src= "https://imgur.com/w6Xg6Q9.png" alt="Upgrade de Velocidade" width="24" height="24">  Quantidade Máxima = 1<br>
-<img src= "https://imgur.com/9UWpWdx.png" alt="Upgrade de Ejeção" width="24" height="24">  Quantidade Máxima = 1<br>
-<img src= "https://i.imgur.com/fnScS7O.png" alt="Linking Tool" width="24" height="24">  Ferramenta de Ligação<br>
-</h4>
-<h5><img src= "https://imgur.com/4lxYpTP.png" alt="Upgrade de Velocidade" width="24" height="24">   Cálculo de Velocidade = Tempo da receita -= ((Tempo da Receita / 2) / 16) * Quantidade de Upgrade de Velocidade</h5>
-<h5><img src= "https://imgur.com/6Dz4vtd.png" alt="Componente de Redstone" width="24" height="24">   Cálculo de Velocidade = Tempo da receita -= ((Tempo da Receita / 2) / 9) * Nível do Componente</h5>
-<h5><img src= "https://imgur.com/bVI5tVi.png" alt="Upgrade de Força" width="24" height="24">Cálculo de Energia = Em Atualização</h5>
-<h5><img src= "https://i.imgur.com/fnScS7O.png" alt="Ferramenta de Ligação" width="24" height="24">   Transfere os itens obtidos pela máquina para um inventario externo. Clique em um Baú (exemplo) para obter as coordenada, precisa estar renomeado com as coordenada para funcionar Ex: w=0,x=1,y=1,x=1,face=up</h5>
-<h5><img src= "https://i.imgur.com/9UWpWdx.png" alt="Ferramenta de Ligação" width="24" height="24">   Transfere os itens criados para um inventario externo acima da máquina. Amplia em 4 o velocidade da máquina.</h5>
-<h5>Cálculo de Energia = Em Atualização</h5>
-<h5>Componentes e Ampliações podem ser removidos pela parte de cima das máquinas</h5>
-<h5>Todas as máquinas podem ejetar o(s) item(s) pronto(s) para cima (Em Construção)</h5>
+## Componentes
 
-<h2 class="heading-element">Máquinas</h2>
-<p><span><img src= "https://imgur.com/yENuczU.png" alt="Generator" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Generator">Gerador</a></span></p>
-<p><span><img src= "https://imgur.com/g1smjLG.png" alt="Press" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Press">Prença</a></span></p>
-<p><span><img src= "https://imgur.com/M7xoOWu.png" alt="Crusher" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Crusher">Triturador</a></span></p>
-<p><span><img src= "https://imgur.com/82Zzc1B.png" alt="Squeezer" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Squeezer">Espremedor</a></span></p>
-<p><span><img src= "https://imgur.com/1v2cLib.png.png" alt="Smeltery" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Smeltery">Fundição</a></span></p>
-<p><span><img src= "https://imgur.com/2Xtsg2E.png" alt="Mob Crusher" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Mob Crusher">Esmagador de Monstros</a></span></p>
-<p><span><img src= "https://imgur.com/1oLICTN.png" alt="Assembler" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Assembler">Montadora</a></span></p>
-<p><span><img src= "https://imgur.com/TnsGtzC.png" alt="Recycler" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Recycler">Reciclador</a></span></p>
-<p><span><img src= "https://imgur.com/pVMfJjO.png" alt="Matter Condenser" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Matter Condenser">Condensador</a></span></p>
-<p><span><img src= "https://imgur.com/SJE9SUh.png" alt="Miner" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Miner">Mineradora</a></span></p>
-<p><span><img src= "https://imgur.com/TahRXaC.png" alt="Factory" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Factory">Fabrica</a> (Terminar)</span></p>
-<p><span><img src= "https://imgur.com/hFahuYA.png" alt="Fermentation Barrel" width="48" height="48"></img><a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Fermentation Barrel">Barril de Fermentação</a> (Terminar)</span></p>
+### Todas as máquinas necessitam de componente do biblioteca [Infinity Nexus Core](https://www.curseforge.com/minecraft/mc-mods/infinity-nexus-core) para trabalhar
 
- <img src= "https://imgur.com/AN3q52b.png" alt="Solar Pane" width="48" height="48">Painel Solar (Fazer)</img>
+#### Componentes e suas Durabilidades:
 
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/6Dz4vtd.png" width="32" height="32" style="vertical-align: middle">&nbsp; Durabilidade = 1000
+</div>
 
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/iWbuhmb.png" width="32" height="32" style="vertical-align: middle">&nbsp; Durabilidade = 2000
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/OaN4FCt.png" width="32" height="32" style="vertical-align: middle">&nbsp; Durabilidade = 4000
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/Srisy5W.png" width="32" height="32" style="vertical-align: middle">&nbsp; Durabilidade = 8000
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/LEFISHL.png" width="32" height="32" style="vertical-align: middle">&nbsp; Durabilidade = 16000
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/NbHOzFe.png" width="32" height="32" style="vertical-align: middle">&nbsp; Durabilidade = 32000
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/IumYCaA.png" width="32" height="32" style="vertical-align: middle">&nbsp; Durabilidade = 64000
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/lm7ufqD.png" width="32" height="32" style="vertical-align: middle">&nbsp; Durabilidade = Infinita
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/HIUXqsa.png" width="32" height="32" style="vertical-align: middle">&nbsp; Usos = 10
+</div>
+
+##### O Componente Ancestral é encontrado apenas em templos do deserto em areia suspeita. Pode se tornar infinito usando um componente Infinity <img src="https://imgur.com/lm7ufqD.png" width="24" height="24" style="vertical-align: middle"> na mão esquerda e o Ancestral <img src="https://imgur.com/HIUXqsa.png" width="24" height="24" style="vertical-align: middle"> na mão direita, isso consumirá o componente Infinity e fará com que o componente Ancestral tenha usos ilimitados.
+
+## Ampliações e Utilitários
+
+### Quase todas as máquinas podem ser aprimoradas em velocidade, consumo de energia e ruído
+
+#### Upgrades Disponíveis:
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/4lxYpTP.png" style="vertical-align: middle">&nbsp; Quantidade Máxima = 16
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/bVI5tVi.png" style="vertical-align: middle">&nbsp; Quantidade Máxima = 16
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/w6Xg6Q9.png" style="vertical-align: middle">&nbsp; Quantidade Máxima = 1
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/9UWpWdx.png" style="vertical-align: middle">&nbsp; Quantidade Máxima = 1
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://i.imgur.com/fnScS7O.png" style="vertical-align: middle">&nbsp; Ferramenta de Ligação
+</div>
+
+#### Cálculos e Funcionalidades:
+- <img src="https://imgur.com/4lxYpTP.png" width="24" height="24" style="vertical-align: middle"> Cálculo de Velocidade = Tempo da receita -= ((Tempo da Receita / 2) / 16) * Quantidade de Upgrade de Velocidade
+
+- <img src="https://imgur.com/6Dz4vtd.png" width="24" height="24" style="vertical-align: middle"> Cálculo de Velocidade = Tempo da receita -= ((Tempo da Receita / 2) / 9) * Nível do Componente
+
+- <img src="https://imgur.com/bVI5tVi.png" width="24" height="24" style="vertical-align: middle"> Cálculo de Energia = Em Atualização
+
+- <img src="https://i.imgur.com/fnScS7O.png" width="24" height="24" style="vertical-align: middle"> Transfere os itens obtidos pela máquina para um inventário externo. Clique em um Baú para obter as coordenadas, precisa estar renomeado com as coordenadas (Ex: w=0,x=1,y=1,x=1,face=up)
+
+- <img src="https://imgur.com/9UWpWdx.png" width="24" height="24" style="vertical-align: middle"> Transfere os itens criados para um inventário externo acima da máquina. Amplia em 4 a velocidade da máquina.
+
+#### Notas Importantes:
+- Componentes e Ampliações podem ser removidos pela parte de cima das máquinas
+- Todas as máquinas podem ejetar o(s) item(s) pronto(s) para cima (Em Construção)
+
+## Máquinas
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/yENuczU.png" width="32" height="32" style="vertical-align: middle"> <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Generator">&nbsp;Gerador</a>
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/g1smjLG.png" width="32" height="32" style="vertical-align: middle"> <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Press">&nbsp;Prensa</a>
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/M7xoOWu.png" width="32" height="32" style="vertical-align: middle"> <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Crusher">&nbsp;Triturador</a>
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/82Zzc1B.png" width="32" height="32" style="vertical-align: middle"> <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Squeezer">&nbsp;Espremedor</a>
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/1v2cLib.png" width="32" height="32" style="vertical-align: middle"> <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Smeltery">&nbsp;Fundição</a>
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/2Xtsg2E.png" width="32" height="32" style="vertical-align: middle"> <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Mob%20Crusher">&nbsp;Esmagador de Monstros</a>
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/1oLICTN.png" width="32" height="32" style="vertical-align: middle"> <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Assembler">&nbsp;Montadora</a>
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/TnsGtzC.png" width="32" height="32" style="vertical-align: middle"> <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Recycler">&nbsp;Reciclador</a>
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/pVMfJjO.png" width="32" height="32" style="vertical-align: middle"> <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Matter%20Condenser">&nbsp;Condensador</a>
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/SJE9SUh.png" width="32" height="32" style="vertical-align: middle"> <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Miner">&nbsp;Mineradora</a>
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/TahRXaC.png" width="32" height="32" style="vertical-align: middle"> <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Factory">&nbsp;Fábrica</a> (Terminar)
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/hFahuYA.png" width="32" height="32" style="vertical-align: middle"> <a href="https://github.com/Reaviik/Infinity-Nexus-Mod-1.20.1/wiki/Fermentation%20Barrel">&nbsp;Barril de Fermentação</a> (Terminar)
+</div>
+
+<div style="display: flex; align-items: center;">
+<img src="https://imgur.com/AN3q52b.png" width="32" height="32" style="vertical-align: middle">&nbsp;Painel Solar (Fazer)
+</div> 
+</div> 
 
