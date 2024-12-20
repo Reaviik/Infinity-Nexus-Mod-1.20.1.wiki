@@ -1,6 +1,6 @@
 <div>
-  <h1>Matador de Mobs</h1>
-  <img src="https://imgur.com/SJE9SUh.png" alt="Press" width="48" height="48">
+  <h1>Mineradora</h1>
+  <img src="https://imgur.com/N68gupl.png" alt="Press" width="48" height="48">
 </div>
 
 <h4>
