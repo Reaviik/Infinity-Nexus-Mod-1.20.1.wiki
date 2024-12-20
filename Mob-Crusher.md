@@ -21,9 +21,11 @@
 Tempo de trabalho: a cada 20 Ticks<br>
 Slot da Espada: Em construção. Na verdade ele funciona, mas de uma maneira não explicável.<br>
 Experiencia: é adicionada ao tanque como se fosse um player a matar o monstro sem encantamentos (Por Enquanto)<br>
-Drops: A quantidade depende do nível do componente instalado similar a +1 nível de Saque para cada componente.<br><br>
+Drops: A quantidade depende do nível do componente instalado similar a +1 nível de Saque para cada componente.<br>
+Componente: Por padrão o componente não é gasto.<br><br>
 
-Obs: No nível 7, 8 e 9, os monstros são mortos por um player sendo possível o drop de itens que só podem ser obtidos quando um player mata um monstro. Porem a espada que será usada deve estar na mão principal do player por limitação do próprio Minecraft. Caso você esteja em um servidor ou jogando com amigos ele escolhera aleatoriamente um player que estiver online para matar o mob.
+Obs¹: Um botão "A" pode ser ativado na interface para mostrar a área de trabalho.
+Obs²: No nível 7, 8 e 9, os monstros são mortos por um player sendo possível o drop de itens que só podem ser obtidos quando um player mata um monstro. Porem a espada que será usada deve estar na mão principal do player por limitação do próprio Minecraft. Caso você esteja em um servidor ou jogando com amigos ele escolhera aleatoriamente um player que estiver online para matar o mob.
 </h5>
 
 <h4>Ampliações aceitas<br>
