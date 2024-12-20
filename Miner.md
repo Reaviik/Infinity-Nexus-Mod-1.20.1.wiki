@@ -58,7 +58,7 @@
 </h4>
 
 <h5>
-  O Matador de Mobs é uma poderosa mineradora (geradora de recursos). Além de não fazer buracos enormes, também evita que você tenha que estar toda hora procurando o mesmo recurso. Uma vez que você coloca um bloco de Minério de Ferro (exemplo) embaixo da mineradora, ela o minerará eternamente se estiver tudo correto.
+  Esta poderosa mineradora (geradora de recursos). Além de não fazer buracos enormes, também evita que você tenha que estar toda hora procurando o mesmo recurso. Uma vez que você coloca um bloco de Minério de Ferro (exemplo) embaixo da mineradora, ela o minerará eternamente se estiver tudo correto.
   <br><br>
   <h4>Requisitos</h4>
   <ul>
