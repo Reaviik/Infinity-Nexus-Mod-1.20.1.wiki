@@ -1,7 +1,7 @@
  <div>
   <h2>
    <h1>Espremedor</h1>
-   <img src= "https://imgur.com/82Zzc1B.png" alt="Squeezer" width="48" height="48"></img>
+   <img src= "https://imgur.com/Nfkn2aa.png" alt="Squeezer" width="48" height="48"></img>
   </h2>
  </div>
 <h5>Uma máquina simples que esmaga coisas para extrair óleos ou líquidos.</h5>
