@@ -43,7 +43,7 @@
 </div>
 
 <div style="display: flex; align-items: center;">
-<img src="https://imgur.com/HIUXqsa.png" width="32" height="32" style="vertical-align: middle">&nbsp; Usos = 10
+<img src="https://imgur.com/HIUXqsa.png" width="32" height="32" style="vertical-align: middle">&nbsp; Usos = 1
 </div>
 
 ##### O Componente Ancestral é encontrado apenas em templos do deserto em areia suspeita. Pode se tornar infinito usando um componente Infinity <img src="https://imgur.com/lm7ufqD.png" width="24" height="24" style="vertical-align: middle"> na mão esquerda e o Ancestral <img src="https://imgur.com/HIUXqsa.png" width="24" height="24" style="vertical-align: middle"> na mão direita, isso consumirá o componente Infinity e fará com que o componente Ancestral tenha usos ilimitados.
